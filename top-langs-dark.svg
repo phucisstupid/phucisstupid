@@ -138,7 +138,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="127.22"
+          width="127.21"
           height="8"
           fill="#000080"
         />
@@ -146,9 +146,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="127.22"
+          x="127.21"
           y="0"
-          width="72.57"
+          width="72.56"
           height="8"
           fill="#F05138"
         />
@@ -156,9 +156,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="199.79"
+          x="199.76999999999998"
           y="0"
-          width="50.44"
+          width="50.43"
           height="8"
           fill="#00A2FF"
         />
@@ -166,9 +166,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="250.23"
+          x="250.2"
           y="0"
-          width="36.19"
+          width="36.22"
           height="8"
           fill="#89e051"
         />
@@ -178,7 +178,7 @@
           data-testid="lang-progress"
           x="286.41999999999996"
           y="0"
-          width="33.69"
+          width="33.68"
           height="8"
           fill="#7e7eff"
         />
@@ -186,9 +186,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="320.10999999999996"
+          x="320.09999999999997"
           y="0"
-          width="24.9"
+          width="24.89"
           height="8"
           fill="#f34b7d"
         />
@@ -199,7 +199,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#000080" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Lua 36.88%
+        Lua 36.87%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
@@ -220,14 +220,14 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#89e051" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Shell 10.49%
+        Shell 10.50%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#7e7eff" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Nix 9.77%
+        Nix 9.76%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
